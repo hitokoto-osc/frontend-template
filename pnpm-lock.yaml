@@ -29,7 +29,7 @@ importers:
         version: 2.2.360
       '@intlify/unplugin-vue-i18n':
         specifier: ^1.4.0
-        version: 1.6.0(rollup@4.14.0)(supports-color@8.1.1)(vue-i18n@9.9.1(vue@3.4.15(typescript@5.9.3)))
+        version: 1.6.0(rollup@5.2.1)(supports-color@8.1.1)(vue-i18n@9.9.1(vue@3.4.15(typescript@5.9.3)))
       '@julr/vite-plugin-validate-env':
         specifier: ^0.2.4
         version: 0.2.5(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1))(zod@3.25.76)
@@ -77,7 +77,7 @@ importers:
         version: 4.6.2(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1))(vue@3.4.15(typescript@5.9.3))
       '@vue-macros/volar':
         specifier: ^0.18.0
-        version: 0.18.18(@vue-macros/reactivity-transform@0.4.8(rollup@4.14.0)(vue@3.4.15(typescript@5.9.3)))(rollup@4.14.0)(typescript@5.9.3)(vue-tsc@1.8.27(typescript@5.9.3))(vue@3.4.15(typescript@5.9.3))
+        version: 0.18.18(@vue-macros/reactivity-transform@0.4.8(rollup@5.2.1)(vue@3.4.15(typescript@5.9.3)))(rollup@5.2.1)(typescript@5.9.3)(vue-tsc@1.8.27(typescript@5.9.3))(vue@3.4.15(typescript@5.9.3))
       '@vue/compiler-sfc':
         specifier: 3.4.15
         version: 3.4.15
@@ -178,11 +178,11 @@ importers:
         specifier: 0.2.4
         version: 0.2.4
       rollup:
-        specifier: 4.14.0
-        version: 4.14.0
+        specifier: 5.2.1
+        version: 5.2.1
       rollup-plugin-obfuscator:
         specifier: 1.1.0
-        version: 1.1.0(javascript-obfuscator@4.1.0)(rollup@4.14.0)
+        version: 1.1.0(javascript-obfuscator@4.1.0)(rollup@5.2.1)
       sass:
         specifier: 1.74.1
         version: 1.74.1
@@ -215,25 +215,25 @@ importers:
         version: 5.9.3
       unocss:
         specifier: ^0.58.0
-        version: 0.58.9(postcss@8.4.38)(rollup@4.14.0)(supports-color@8.1.1)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1))
+        version: 0.58.9(postcss@8.4.38)(rollup@5.2.1)(supports-color@8.1.1)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1))
       unplugin-auto-import:
         specifier: 0.17.5
-        version: 0.17.5(@vueuse/core@10.7.2(vue@3.4.15(typescript@5.9.3)))(rollup@4.14.0)
+        version: 0.17.5(@vueuse/core@10.7.2(vue@3.4.15(typescript@5.9.3)))(rollup@5.2.1)
       unplugin-icons:
         specifier: ^0.18.0
         version: 0.18.5(@vue/compiler-sfc@3.4.15)(supports-color@8.1.1)(vue-template-compiler@2.7.16)
       unplugin-vue-components:
         specifier: 0.26.0
-        version: 0.26.0(@babel/parser@7.28.0)(rollup@4.14.0)(supports-color@8.1.1)(vue@3.4.15(typescript@5.9.3))
+        version: 0.26.0(@babel/parser@7.28.0)(rollup@5.2.1)(supports-color@8.1.1)(vue@3.4.15(typescript@5.9.3))
       unplugin-vue-macros:
         specifier: ^2.6.1
-        version: 2.14.5(@vueuse/core@10.7.2(vue@3.4.15(typescript@5.9.3)))(esbuild@0.19.5)(rollup@4.14.0)(typescript@5.9.3)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1))(vue-tsc@1.8.27(typescript@5.9.3))(vue@3.4.15(typescript@5.9.3))
+        version: 2.14.5(@vueuse/core@10.7.2(vue@3.4.15(typescript@5.9.3)))(esbuild@0.19.5)(rollup@5.2.1)(typescript@5.9.3)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1))(vue-tsc@1.8.27(typescript@5.9.3))(vue@3.4.15(typescript@5.9.3))
       unplugin-vue-markdown:
         specifier: ^0.25.0
-        version: 0.25.2(rollup@4.14.0)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1))
+        version: 0.25.2(rollup@5.2.1)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1))
       unplugin-vue-router:
         specifier: 0.7.0
-        version: 0.7.0(rollup@4.14.0)(vue-router@4.2.5(vue@3.4.15(typescript@5.9.3)))(vue@3.4.15(typescript@5.9.3))
+        version: 0.7.0(rollup@5.2.1)(vue-router@4.2.5(vue@3.4.15(typescript@5.9.3)))(vue@3.4.15(typescript@5.9.3))
       vite:
         specifier: 5.0.12
         version: 5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1)
@@ -242,7 +242,7 @@ importers:
         version: 0.6.4(eslint@8.57.1(supports-color@8.1.1))(optionator@0.9.3)(stylelint@15.11.0(supports-color@8.1.1)(typescript@5.9.3))(typescript@5.9.3)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1))(vue-tsc@1.8.27(typescript@5.9.3))
       vite-plugin-inspect:
         specifier: 0.8.3
-        version: 0.8.3(rollup@4.14.0)(supports-color@8.1.1)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1))
+        version: 0.8.3(rollup@5.2.1)(supports-color@8.1.1)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1))
       vite-plugin-md:
         specifier: 0.21.5
         version: 0.21.5(@vitejs/plugin-vue@4.6.2(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1))(vue@3.4.15(typescript@5.9.3)))(happy-dom@8.9.0)(jsdom@23.0.1(supports-color@8.1.1))(sass@1.74.1)(sugarss@2.0.0)(supports-color@8.1.1)(terser@5.43.1)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1))
@@ -251,7 +251,7 @@ importers:
         version: 0.17.5(supports-color@8.1.1)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1))(workbox-build@7.0.0(supports-color@8.1.1))(workbox-window@7.0.0)
       vite-plugin-vue-devtools:
         specifier: 1.0.0-rc.8
-        version: 1.0.0-rc.8(pug@3.0.2)(rollup@4.14.0)(supports-color@8.1.1)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1))
+        version: 1.0.0-rc.8(pug@3.0.2)(rollup@5.2.1)(supports-color@8.1.1)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1))
       vite-plugin-vue-layouts:
         specifier: 0.11.0
         version: 0.11.0(supports-color@8.1.1)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1))(vue-router@4.2.5(vue@3.4.15(typescript@5.9.3)))(vue@3.4.15(typescript@5.9.3))
@@ -1755,13 +1755,33 @@ packages:
     cpu: [arm]
     os: [android]
 
+  '@rollup/rollup-android-arm-eabi@5.2.1':
+    resolution: {integrity: sha512-hY0HTI/45EMPf3V4OujCFP7ok6wAnv3BO8MCEIZYHmo9FLbH1uziZMJVowIRB+Z59RZxYme8oXBYl+o/XI+XUQ==}
+    cpu: [arm]
+    os: [android]
+
   '@rollup/rollup-android-arm64@4.14.0':
     resolution: {integrity: sha512-fI9nduZhCccjzlsA/OuAwtFGWocxA4gqXGTLvOyiF8d+8o0fZUeSztixkYjcGq1fGZY3Tkq4yRvHPFxU+jdZ9Q==}
     cpu: [arm64]
     os: [android]
 
+  '@rollup/rollup-android-arm64@5.2.1':
+    resolution: {integrity: sha512-yhomeyTaCd2c77L7plp+mDBTd70iJ0XI4/Vb6JpJoaSvpPpht07ySNhpyhyxMX5JM/ZseIOKhb+YSVmP5pZWEA==}
+    cpu: [arm64]
+    os: [android]
+
+  '@rollup/rollup-android-x64@5.2.1':
+    resolution: {integrity: sha512-NJRNx6cPNCoXXzy6bgIJ5GiJZM5Q2GFKHoqEKWcTPm/ne3sP2Ox3PfjBL0dsRhMRZKaseWeqg6sd1EDAVthTqg==}
+    cpu: [x64]
+    os: [android]
+
   '@rollup/rollup-darwin-arm64@4.14.0':
     resolution: {integrity: sha512-BcnSPRM76/cD2gQC+rQNGBN6GStBs2pl/FpweW8JYuz5J/IEa0Fr4AtrPv766DB/6b2MZ/AfSIOSGw3nEIP8SA==}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@rollup/rollup-darwin-arm64@5.2.1':
+    resolution: {integrity: sha512-IjGIRCajGFxQFb80OUXZq6ISbSqqnaa72LyGXP5h7o74xJ+2MvBH/7uUBYHdL+IOfgZ04Yb5FQ1bLjWoGAwL5w==}
     cpu: [arm64]
     os: [darwin]
 
@@ -1770,13 +1790,46 @@ packages:
     cpu: [x64]
     os: [darwin]
 
+  '@rollup/rollup-darwin-x64@5.2.1':
+    resolution: {integrity: sha512-odTjyaVYHpLqtU+n2zVx/FEKjWeqhiz78nc+oaV+RC/TUTJ21opyasZzduj05N4rWu3p3QuUs0DOfFFVxOZN1g==}
+    cpu: [x64]
+    os: [darwin]
+
+  '@rollup/rollup-freebsd-arm64@5.2.1':
+    resolution: {integrity: sha512-FEHmrwfuRl1jccxn1FgVjeILj4WlX/uYISFZDRevJJ7TJCeFLfBzV33jkCNcN1980hOiNMU/6LO7mbAG8xeNnQ==}
+    cpu: [arm64]
+    os: [freebsd]
+
+  '@rollup/rollup-freebsd-x64@5.2.1':
+    resolution: {integrity: sha512-A5rnDM3MqYkMHPzQjzrSdiJD+rmuGzPwgtYx8rY+a03RoaCfCm9hIQOgLxvJbmUXFWalSYItbDxfIlUHJREjvw==}
+    cpu: [x64]
+    os: [freebsd]
+
   '@rollup/rollup-linux-arm-gnueabihf@4.14.0':
     resolution: {integrity: sha512-ygrGVhQP47mRh0AAD0zl6QqCbNsf0eTo+vgwkY6LunBcg0f2Jv365GXlDUECIyoXp1kKwL5WW6rsO429DBY/bA==}
     cpu: [arm]
     os: [linux]
 
+  '@rollup/rollup-linux-arm-gnueabihf@5.2.1':
+    resolution: {integrity: sha512-gpWtFY0Hc/cLne+ykFjjI0qTEd5f6unEV/Wl0xcz9lz4wpSS3MY7cM3YmXpGvO3lXTldi7QrjrRlmHprxGxNEw==}
+    cpu: [arm]
+    os: [linux]
+    libc: [glibc]
+
+  '@rollup/rollup-linux-arm-musleabihf@5.2.1':
+    resolution: {integrity: sha512-X4+E8fPeebKZXKGPtZxHiH2XQ0Q/tcxG3SwGxkEW1n0H9BvaGCpqDR7qOKfPY3lOyaMl45KvgP0TEv66lINyOA==}
+    cpu: [arm]
+    os: [linux]
+    libc: [musl]
+
   '@rollup/rollup-linux-arm64-gnu@4.14.0':
     resolution: {integrity: sha512-x+uJ6MAYRlHGe9wi4HQjxpaKHPM3d3JjqqCkeC5gpnnI6OWovLdXTpfa8trjxPLnWKyBsSi5kne+146GAxFt4A==}
+    cpu: [arm64]
+    os: [linux]
+    libc: [glibc]
+
+  '@rollup/rollup-linux-arm64-gnu@5.2.1':
+    resolution: {integrity: sha512-rDRHTeEofq1+k9qQgSGZ1qD+v4dDnWU9BwtdFc3c0RDAsrZE+VQfXmh3ZLsfo0QIVzRQwMedXz2by5zGl4vqNg==}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
@@ -1787,11 +1840,41 @@ packages:
     os: [linux]
     libc: [musl]
 
+  '@rollup/rollup-linux-arm64-musl@5.2.1':
+    resolution: {integrity: sha512-9F3QtITD1nlFhnKESXIibZHDUo2FHcIib9er2p8V5ctOKChRivCLlD4ln2GSFdqlciVRlHUawIM9l+4iMNgOFQ==}
+    cpu: [arm64]
+    os: [linux]
+    libc: [musl]
+
+  '@rollup/rollup-linux-loong64-gnu@5.2.1':
+    resolution: {integrity: sha512-2tRSczWK6gaKFIErj3yQu4hvIu0mSr1WBLBTkD4rAclYmxpXLdbAbWqd5c+I3oMnS2km5rICaWy0Li2Nql8lmg==}
+    cpu: [loong64]
+    os: [linux]
+    libc: [glibc]
+
+  '@rollup/rollup-linux-loong64-musl@5.2.1':
+    resolution: {integrity: sha512-Ioi/Hpyzzw8W7xMcidBIejd7MNbR0VkKgAEJBal178R3XJCfsskcxlLCRTpVa6C36jKbDjrQI4feHbwjUF9eqQ==}
+    cpu: [loong64]
+    os: [linux]
+    libc: [musl]
+
   '@rollup/rollup-linux-powerpc64le-gnu@4.14.0':
     resolution: {integrity: sha512-xV0d5jDb4aFu84XKr+lcUJ9y3qpIWhttO3Qev97z8DKLXR62LC3cXT/bMZXrjLF9X+P5oSmJTzAhqwUbY96PnA==}
     cpu: [ppc64le]
     os: [linux]
     libc: [glibc]
+
+  '@rollup/rollup-linux-ppc64-gnu@5.2.1':
+    resolution: {integrity: sha512-76OA2P7ACiLkIUYby1vuFzqnRB/kl5U9NYf9wq6ICg7aIPhooaX1FaRdNgS6iAzjn7eGJBAqGU853sp/mK0i2Q==}
+    cpu: [ppc64]
+    os: [linux]
+    libc: [glibc]
+
+  '@rollup/rollup-linux-ppc64-musl@5.2.1':
+    resolution: {integrity: sha512-AjX3A4H8aXmwNIo3GCujvGsWvPGjTWqpK9A7aS5ykcD/xUedGDWcwYnod4pVeIQQo49MNyZcfAXq8qhHBszJHw==}
+    cpu: [ppc64]
+    os: [linux]
+    libc: [musl]
 
   '@rollup/rollup-linux-riscv64-gnu@4.14.0':
     resolution: {integrity: sha512-SDDhBQwZX6LPRoPYjAZWyL27LbcBo7WdBFWJi5PI9RPCzU8ijzkQn7tt8NXiXRiFMJCVpkuMkBf4OxSxVMizAw==}
@@ -1799,8 +1882,26 @@ packages:
     os: [linux]
     libc: [glibc]
 
+  '@rollup/rollup-linux-riscv64-gnu@5.2.1':
+    resolution: {integrity: sha512-KA4LZe9IKOi2mwN6Fgoh5G0MLlksc2erHAZ9gLEPbKqGKuthhX8zdLTlv6ByPjyYeQkF1s6dosFpRIxuDh/fWw==}
+    cpu: [riscv64]
+    os: [linux]
+    libc: [glibc]
+
+  '@rollup/rollup-linux-riscv64-musl@5.2.1':
+    resolution: {integrity: sha512-fAlE6kEvOjF4c1NAN65w8hD7rEwk2AZszLajxSOFEHWb6kEU0CHtj8qbK9TwBiLEtkqyhyEyEoNec/LXA8aIRA==}
+    cpu: [riscv64]
+    os: [linux]
+    libc: [musl]
+
   '@rollup/rollup-linux-s390x-gnu@4.14.0':
     resolution: {integrity: sha512-RxB/qez8zIDshNJDufYlTT0ZTVut5eCpAZ3bdXDU9yTxBzui3KhbGjROK2OYTTor7alM7XBhssgoO3CZ0XD3qA==}
+    cpu: [s390x]
+    os: [linux]
+    libc: [glibc]
+
+  '@rollup/rollup-linux-s390x-gnu@5.2.1':
+    resolution: {integrity: sha512-kk6HCH21Sz8nDpAFemGnpvJKBpWazIo2zyQJzy8gi8hgLPBrARdOJGzDXwDFLURXsGQbxT8H0mwmnv6F4xG4vw==}
     cpu: [s390x]
     os: [linux]
     libc: [glibc]
@@ -1811,14 +1912,41 @@ packages:
     os: [linux]
     libc: [glibc]
 
+  '@rollup/rollup-linux-x64-gnu@5.2.1':
+    resolution: {integrity: sha512-Ii01pEVTu5X2AJWm0a4X0GGZbpPPfr9qbkTs1ibNoWrLXxZ0lSuuSBQzy3pXsZBjIdIRed/g3pb+g0Akp8aVPg==}
+    cpu: [x64]
+    os: [linux]
+    libc: [glibc]
+
   '@rollup/rollup-linux-x64-musl@4.14.0':
     resolution: {integrity: sha512-i0QwbHYfnOMYsBEyjxcwGu5SMIi9sImDVjDg087hpzXqhBSosxkE7gyIYFHgfFl4mr7RrXksIBZ4DoLoP4FhJg==}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
+  '@rollup/rollup-linux-x64-musl@5.2.1':
+    resolution: {integrity: sha512-U3ubZ1CiwpdgMYoZXnficyhQWxK03sEM2T1a5WHKS12vw94WGaMSOe59KmCNW1X3kxFKsAxg+7/Ep8AwwJu/RQ==}
+    cpu: [x64]
+    os: [linux]
+    libc: [musl]
+
+  '@rollup/rollup-openbsd-x64@5.2.1':
+    resolution: {integrity: sha512-Ltkng85KTF9liazQYZDHRXuzhzrKJ2RBEGrxMByoE/lYuD6aiDQjYJuXW40QkkrojVUd/Q5waxQ8ZR62AfaGQQ==}
+    cpu: [x64]
+    os: [openbsd]
+
+  '@rollup/rollup-openharmony-arm64@5.2.1':
+    resolution: {integrity: sha512-ucHkAkeYura4XOJlI+2ZKHl5CWz/4fIueHt0VkUvUgeZaeK1k6V5k3Ojv3c/J2KFjidKL65Uv8ip0eFYt8Awsw==}
+    cpu: [arm64]
+    os: [openharmony]
+
   '@rollup/rollup-win32-arm64-msvc@4.14.0':
     resolution: {integrity: sha512-Fq52EYb0riNHLBTAcL0cun+rRwyZ10S9vKzhGKKgeD+XbwunszSY0rVMco5KbOsTlwovP2rTOkiII/fQ4ih/zQ==}
+    cpu: [arm64]
+    os: [win32]
+
+  '@rollup/rollup-win32-arm64-msvc@5.2.1':
+    resolution: {integrity: sha512-UaB06QTaKXoclEChHZkRWgNW+HYk4FCTVCG9IjYKX15IIISJtOoIHy1c9xH7FbWsydDiTBDD2jh64UU9BaC8kg==}
     cpu: [arm64]
     os: [win32]
 
@@ -1827,8 +1955,23 @@ packages:
     cpu: [ia32]
     os: [win32]
 
+  '@rollup/rollup-win32-ia32-msvc@5.2.1':
+    resolution: {integrity: sha512-63iF8Gl7pnZPk7/C5YuiO4jf2aIh4Wf7eB0/mKPQ6Kl6gWLqWdT/pItCR6Pn7LAPPqsjVO/eMCvdWndqPMK7nw==}
+    cpu: [ia32]
+    os: [win32]
+
+  '@rollup/rollup-win32-x64-gnu@5.2.1':
+    resolution: {integrity: sha512-jciJdqj9F/9+ges1Jp3uinNfhUrusiG3hrWJIVYHJmgHjZ6TK/WHo0zdAD/rV7XaI0GtAZqrB9RkOKzzIffFFQ==}
+    cpu: [x64]
+    os: [win32]
+
   '@rollup/rollup-win32-x64-msvc@4.14.0':
     resolution: {integrity: sha512-aGg7iToJjdklmxlUlJh/PaPNa4PmqHfyRMLunbL3eaMO0gp656+q1zOKkpJ/CVe9CryJv6tAN1HDoR8cNGzkag==}
+    cpu: [x64]
+    os: [win32]
+
+  '@rollup/rollup-win32-x64-msvc@5.2.1':
+    resolution: {integrity: sha512-WrLwQSmETRyVHHNJ8Qq8gERnJMXShdPe53Lb6vbNVUd/NAxkfJL6vbmdBaWATbF+l4XdxCIhiksYqn0Dn7mnlg==}
     cpu: [x64]
     os: [win32]
 
@@ -6140,6 +6283,11 @@ packages:
     engines: {node: '>=18.0.0', npm: '>=8.0.0'}
     hasBin: true
 
+  rollup@5.2.1:
+    resolution: {integrity: sha512-avEk+LLxNFNQ+khpQG0cxmUlIR8nCrVIq1uxOSLgODgnQDYgJX3u5tAOxHxRSJLCXqbacxcNWm+hD9T99hYMsw==}
+    engines: {node: '>=22.22.0', npm: '>=10.9.3'}
+    hasBin: true
+
   rrweb-cssom@0.6.0:
     resolution: {integrity: sha512-APM0Gt1KoXBz0iIkkdB/kfvGOwC4UuJFeG/c+yV7wSc7q96cG/kJ0HiYCnzivD9SB53cLV1MlHFNfOuPaadYSw==}
 
@@ -9155,11 +9303,11 @@ snapshots:
 
   '@intlify/shared@9.9.1': {}
 
-  '@intlify/unplugin-vue-i18n@1.6.0(rollup@4.14.0)(supports-color@8.1.1)(vue-i18n@9.9.1(vue@3.4.15(typescript@5.9.3)))':
+  '@intlify/unplugin-vue-i18n@1.6.0(rollup@5.2.1)(supports-color@8.1.1)(vue-i18n@9.9.1(vue@3.4.15(typescript@5.9.3)))':
     dependencies:
       '@intlify/bundle-utils': 7.5.1(vue-i18n@9.9.1(vue@3.4.15(typescript@5.9.3)))
       '@intlify/shared': 9.10.1
-      '@rollup/pluginutils': 5.1.0(rollup@4.14.0)
+      '@rollup/pluginutils': 5.1.0(rollup@5.2.1)
       '@vue/compiler-sfc': 3.4.15
       debug: 4.3.4(supports-color@8.1.1)
       fast-glob: 3.3.2
@@ -9370,81 +9518,159 @@ snapshots:
       picomatch: 2.3.1
       rollup: 2.79.2
 
-  '@rollup/pluginutils@5.0.5(rollup@4.14.0)':
+  '@rollup/pluginutils@5.0.5(rollup@5.2.1)':
     dependencies:
       '@types/estree': 1.0.5
       estree-walker: 2.0.2
       picomatch: 2.3.1
     optionalDependencies:
-      rollup: 4.14.0
+      rollup: 5.2.1
 
-  '@rollup/pluginutils@5.1.0(rollup@4.14.0)':
+  '@rollup/pluginutils@5.1.0(rollup@5.2.1)':
     dependencies:
       '@types/estree': 1.0.5
       estree-walker: 2.0.2
       picomatch: 2.3.1
     optionalDependencies:
-      rollup: 4.14.0
+      rollup: 5.2.1
 
-  '@rollup/pluginutils@5.1.3(rollup@4.14.0)':
+  '@rollup/pluginutils@5.1.3(rollup@5.2.1)':
     dependencies:
       '@types/estree': 1.0.6
       estree-walker: 2.0.2
       picomatch: 4.0.2
     optionalDependencies:
-      rollup: 4.14.0
+      rollup: 5.2.1
 
-  '@rollup/pluginutils@5.1.4(rollup@4.14.0)':
+  '@rollup/pluginutils@5.1.4(rollup@5.2.1)':
     dependencies:
       '@types/estree': 1.0.6
       estree-walker: 2.0.2
       picomatch: 4.0.2
     optionalDependencies:
-      rollup: 4.14.0
+      rollup: 5.2.1
 
   '@rollup/rollup-android-arm-eabi@4.14.0':
+    optional: true
+
+  '@rollup/rollup-android-arm-eabi@5.2.1':
     optional: true
 
   '@rollup/rollup-android-arm64@4.14.0':
     optional: true
 
+  '@rollup/rollup-android-arm64@5.2.1':
+    optional: true
+
+  '@rollup/rollup-android-x64@5.2.1':
+    optional: true
+
   '@rollup/rollup-darwin-arm64@4.14.0':
+    optional: true
+
+  '@rollup/rollup-darwin-arm64@5.2.1':
     optional: true
 
   '@rollup/rollup-darwin-x64@4.14.0':
     optional: true
 
+  '@rollup/rollup-darwin-x64@5.2.1':
+    optional: true
+
+  '@rollup/rollup-freebsd-arm64@5.2.1':
+    optional: true
+
+  '@rollup/rollup-freebsd-x64@5.2.1':
+    optional: true
+
   '@rollup/rollup-linux-arm-gnueabihf@4.14.0':
+    optional: true
+
+  '@rollup/rollup-linux-arm-gnueabihf@5.2.1':
+    optional: true
+
+  '@rollup/rollup-linux-arm-musleabihf@5.2.1':
     optional: true
 
   '@rollup/rollup-linux-arm64-gnu@4.14.0':
     optional: true
 
+  '@rollup/rollup-linux-arm64-gnu@5.2.1':
+    optional: true
+
   '@rollup/rollup-linux-arm64-musl@4.14.0':
+    optional: true
+
+  '@rollup/rollup-linux-arm64-musl@5.2.1':
+    optional: true
+
+  '@rollup/rollup-linux-loong64-gnu@5.2.1':
+    optional: true
+
+  '@rollup/rollup-linux-loong64-musl@5.2.1':
     optional: true
 
   '@rollup/rollup-linux-powerpc64le-gnu@4.14.0':
     optional: true
 
+  '@rollup/rollup-linux-ppc64-gnu@5.2.1':
+    optional: true
+
+  '@rollup/rollup-linux-ppc64-musl@5.2.1':
+    optional: true
+
   '@rollup/rollup-linux-riscv64-gnu@4.14.0':
+    optional: true
+
+  '@rollup/rollup-linux-riscv64-gnu@5.2.1':
+    optional: true
+
+  '@rollup/rollup-linux-riscv64-musl@5.2.1':
     optional: true
 
   '@rollup/rollup-linux-s390x-gnu@4.14.0':
     optional: true
 
+  '@rollup/rollup-linux-s390x-gnu@5.2.1':
+    optional: true
+
   '@rollup/rollup-linux-x64-gnu@4.14.0':
+    optional: true
+
+  '@rollup/rollup-linux-x64-gnu@5.2.1':
     optional: true
 
   '@rollup/rollup-linux-x64-musl@4.14.0':
     optional: true
 
+  '@rollup/rollup-linux-x64-musl@5.2.1':
+    optional: true
+
+  '@rollup/rollup-openbsd-x64@5.2.1':
+    optional: true
+
+  '@rollup/rollup-openharmony-arm64@5.2.1':
+    optional: true
+
   '@rollup/rollup-win32-arm64-msvc@4.14.0':
+    optional: true
+
+  '@rollup/rollup-win32-arm64-msvc@5.2.1':
     optional: true
 
   '@rollup/rollup-win32-ia32-msvc@4.14.0':
     optional: true
 
+  '@rollup/rollup-win32-ia32-msvc@5.2.1':
+    optional: true
+
+  '@rollup/rollup-win32-x64-gnu@5.2.1':
+    optional: true
+
   '@rollup/rollup-win32-x64-msvc@4.14.0':
+    optional: true
+
+  '@rollup/rollup-win32-x64-msvc@5.2.1':
     optional: true
 
   '@rtsao/scc@1.1.0': {}
@@ -9687,20 +9913,20 @@ snapshots:
       unhead: 1.11.20
       vue: 3.4.15(typescript@5.9.3)
 
-  '@unocss/astro@0.58.9(rollup@4.14.0)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1))':
+  '@unocss/astro@0.58.9(rollup@5.2.1)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1))':
     dependencies:
       '@unocss/core': 0.58.9
       '@unocss/reset': 0.58.9
-      '@unocss/vite': 0.58.9(rollup@4.14.0)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1))
+      '@unocss/vite': 0.58.9(rollup@5.2.1)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1))
     optionalDependencies:
       vite: 5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1)
     transitivePeerDependencies:
       - rollup
 
-  '@unocss/cli@0.58.9(rollup@4.14.0)':
+  '@unocss/cli@0.58.9(rollup@5.2.1)':
     dependencies:
       '@ampproject/remapping': 2.3.0
-      '@rollup/pluginutils': 5.1.0(rollup@4.14.0)
+      '@rollup/pluginutils': 5.1.0(rollup@5.2.1)
       '@unocss/config': 0.58.9
       '@unocss/core': 0.58.9
       '@unocss/preset-uno': 0.58.9
@@ -9824,10 +10050,10 @@ snapshots:
     dependencies:
       '@unocss/core': 0.58.9
 
-  '@unocss/vite@0.58.9(rollup@4.14.0)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1))':
+  '@unocss/vite@0.58.9(rollup@5.2.1)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1))':
     dependencies:
       '@ampproject/remapping': 2.3.0
-      '@rollup/pluginutils': 5.1.0(rollup@4.14.0)
+      '@rollup/pluginutils': 5.1.0(rollup@5.2.1)
       '@unocss/config': 0.58.9
       '@unocss/core': 0.58.9
       '@unocss/inspector': 0.58.9
@@ -9930,10 +10156,10 @@ snapshots:
     transitivePeerDependencies:
       - vue
 
-  '@vue-macros/common@1.10.2(rollup@4.14.0)(vue@3.4.15(typescript@5.9.3))':
+  '@vue-macros/common@1.10.2(rollup@5.2.1)(vue@3.4.15(typescript@5.9.3))':
     dependencies:
       '@babel/types': 7.24.0
-      '@rollup/pluginutils': 5.1.0(rollup@4.14.0)
+      '@rollup/pluginutils': 5.1.0(rollup@5.2.1)
       '@vue/compiler-sfc': 3.4.21
       ast-kit: 0.12.1
       local-pkg: 0.5.0
@@ -9943,10 +10169,10 @@ snapshots:
     transitivePeerDependencies:
       - rollup
 
-  '@vue-macros/common@1.11.0(rollup@4.14.0)(vue@3.4.15(typescript@5.9.3))':
+  '@vue-macros/common@1.11.0(rollup@5.2.1)(vue@3.4.15(typescript@5.9.3))':
     dependencies:
       '@babel/types': 7.28.1
-      '@rollup/pluginutils': 5.1.4(rollup@4.14.0)
+      '@rollup/pluginutils': 5.1.4(rollup@5.2.1)
       '@vue/compiler-sfc': 3.5.13
       ast-kit: 1.4.2
       local-pkg: 0.5.0
@@ -9978,12 +10204,12 @@ snapshots:
     optionalDependencies:
       vue: 3.5.13(typescript@5.9.3)
 
-  '@vue-macros/common@1.8.0(rollup@4.14.0)(vue@3.4.15(typescript@5.9.3))':
+  '@vue-macros/common@1.8.0(rollup@5.2.1)(vue@3.4.15(typescript@5.9.3))':
     dependencies:
       '@babel/types': 7.23.0
-      '@rollup/pluginutils': 5.0.5(rollup@4.14.0)
+      '@rollup/pluginutils': 5.0.5(rollup@5.2.1)
       '@vue/compiler-sfc': 3.4.15
-      ast-kit: 0.11.3(rollup@4.14.0)
+      ast-kit: 0.11.3(rollup@5.2.1)
       local-pkg: 0.4.3
       magic-string-ast: 0.3.0
     optionalDependencies:
@@ -10028,10 +10254,10 @@ snapshots:
       unplugin: 1.16.1
       vue: 3.4.15(typescript@5.9.3)
 
-  '@vue-macros/define-props@2.0.4(@vue-macros/reactivity-transform@0.4.8(rollup@4.14.0)(vue@3.4.15(typescript@5.9.3)))(rollup@4.14.0)(vue@3.4.15(typescript@5.9.3))':
+  '@vue-macros/define-props@2.0.4(@vue-macros/reactivity-transform@0.4.8(rollup@5.2.1)(vue@3.4.15(typescript@5.9.3)))(rollup@5.2.1)(vue@3.4.15(typescript@5.9.3))':
     dependencies:
-      '@vue-macros/common': 1.10.2(rollup@4.14.0)(vue@3.4.15(typescript@5.9.3))
-      '@vue-macros/reactivity-transform': 0.4.8(rollup@4.14.0)(vue@3.4.15(typescript@5.9.3))
+      '@vue-macros/common': 1.10.2(rollup@5.2.1)(vue@3.4.15(typescript@5.9.3))
+      '@vue-macros/reactivity-transform': 0.4.8(rollup@5.2.1)(vue@3.4.15(typescript@5.9.3))
       unplugin: 1.16.1
       vue: 3.4.15(typescript@5.9.3)
     transitivePeerDependencies:
@@ -10116,10 +10342,10 @@ snapshots:
     transitivePeerDependencies:
       - vue
 
-  '@vue-macros/reactivity-transform@0.4.8(rollup@4.14.0)(vue@3.4.15(typescript@5.9.3))':
+  '@vue-macros/reactivity-transform@0.4.8(rollup@5.2.1)(vue@3.4.15(typescript@5.9.3))':
     dependencies:
       '@babel/parser': 7.28.0
-      '@vue-macros/common': 1.11.0(rollup@4.14.0)(vue@3.4.15(typescript@5.9.3))
+      '@vue-macros/common': 1.11.0(rollup@5.2.1)(vue@3.4.15(typescript@5.9.3))
       '@vue/compiler-core': 3.5.13
       '@vue/shared': 3.5.13
       magic-string: 0.30.17
@@ -10166,9 +10392,9 @@ snapshots:
     transitivePeerDependencies:
       - vue
 
-  '@vue-macros/short-bind@0.2.3(rollup@4.14.0)(vue@3.4.15(typescript@5.9.3))':
+  '@vue-macros/short-bind@0.2.3(rollup@5.2.1)(vue@3.4.15(typescript@5.9.3))':
     dependencies:
-      '@vue-macros/common': 1.10.2(rollup@4.14.0)(vue@3.4.15(typescript@5.9.3))
+      '@vue-macros/common': 1.10.2(rollup@5.2.1)(vue@3.4.15(typescript@5.9.3))
       '@vue/compiler-core': 3.4.21
     transitivePeerDependencies:
       - rollup
@@ -10188,9 +10414,9 @@ snapshots:
     transitivePeerDependencies:
       - vue
 
-  '@vue-macros/short-vmodel@1.4.3(rollup@4.14.0)(vue@3.4.15(typescript@5.9.3))':
+  '@vue-macros/short-vmodel@1.4.3(rollup@5.2.1)(vue@3.4.15(typescript@5.9.3))':
     dependencies:
-      '@vue-macros/common': 1.10.2(rollup@4.14.0)(vue@3.4.15(typescript@5.9.3))
+      '@vue-macros/common': 1.10.2(rollup@5.2.1)(vue@3.4.15(typescript@5.9.3))
       '@vue/compiler-core': 3.4.21
     transitivePeerDependencies:
       - rollup
@@ -10203,13 +10429,13 @@ snapshots:
     transitivePeerDependencies:
       - vue
 
-  '@vue-macros/volar@0.18.18(@vue-macros/reactivity-transform@0.4.8(rollup@4.14.0)(vue@3.4.15(typescript@5.9.3)))(rollup@4.14.0)(typescript@5.9.3)(vue-tsc@1.8.27(typescript@5.9.3))(vue@3.4.15(typescript@5.9.3))':
+  '@vue-macros/volar@0.18.18(@vue-macros/reactivity-transform@0.4.8(rollup@5.2.1)(vue@3.4.15(typescript@5.9.3)))(rollup@5.2.1)(typescript@5.9.3)(vue-tsc@1.8.27(typescript@5.9.3))(vue@3.4.15(typescript@5.9.3))':
     dependencies:
-      '@rollup/pluginutils': 5.1.0(rollup@4.14.0)
-      '@vue-macros/common': 1.10.2(rollup@4.14.0)(vue@3.4.15(typescript@5.9.3))
-      '@vue-macros/define-props': 2.0.4(@vue-macros/reactivity-transform@0.4.8(rollup@4.14.0)(vue@3.4.15(typescript@5.9.3)))(rollup@4.14.0)(vue@3.4.15(typescript@5.9.3))
-      '@vue-macros/short-bind': 0.2.3(rollup@4.14.0)(vue@3.4.15(typescript@5.9.3))
-      '@vue-macros/short-vmodel': 1.4.3(rollup@4.14.0)(vue@3.4.15(typescript@5.9.3))
+      '@rollup/pluginutils': 5.1.0(rollup@5.2.1)
+      '@vue-macros/common': 1.10.2(rollup@5.2.1)(vue@3.4.15(typescript@5.9.3))
+      '@vue-macros/define-props': 2.0.4(@vue-macros/reactivity-transform@0.4.8(rollup@5.2.1)(vue@3.4.15(typescript@5.9.3)))(rollup@5.2.1)(vue@3.4.15(typescript@5.9.3))
+      '@vue-macros/short-bind': 0.2.3(rollup@5.2.1)(vue@3.4.15(typescript@5.9.3))
+      '@vue-macros/short-vmodel': 1.4.3(rollup@5.2.1)(vue@3.4.15(typescript@5.9.3))
       '@vue/language-core': 1.8.27(typescript@5.9.3)
       '@vue/shared': 3.4.21
     optionalDependencies:
@@ -10756,10 +10982,10 @@ snapshots:
 
   assign-symbols@1.0.0: {}
 
-  ast-kit@0.11.3(rollup@4.14.0):
+  ast-kit@0.11.3(rollup@5.2.1):
     dependencies:
       '@babel/parser': 7.27.0
-      '@rollup/pluginutils': 5.1.4(rollup@4.14.0)
+      '@rollup/pluginutils': 5.1.4(rollup@5.2.1)
       pathe: 1.1.1
     transitivePeerDependencies:
       - rollup
@@ -10769,10 +10995,10 @@ snapshots:
       '@babel/parser': 7.27.0
       pathe: 1.1.2
 
-  ast-kit@0.9.5(rollup@4.14.0):
+  ast-kit@0.9.5(rollup@5.2.1):
     dependencies:
       '@babel/parser': 7.24.4
-      '@rollup/pluginutils': 5.0.5(rollup@4.14.0)
+      '@rollup/pluginutils': 5.0.5(rollup@5.2.1)
       pathe: 1.1.1
     transitivePeerDependencies:
       - rollup
@@ -10782,10 +11008,10 @@ snapshots:
       '@babel/parser': 7.28.0
       pathe: 2.0.3
 
-  ast-walker-scope@0.5.0(rollup@4.14.0):
+  ast-walker-scope@0.5.0(rollup@5.2.1):
     dependencies:
       '@babel/parser': 7.24.4
-      ast-kit: 0.9.5(rollup@4.14.0)
+      ast-kit: 0.9.5(rollup@5.2.1)
     transitivePeerDependencies:
       - rollup
 
@@ -14485,11 +14711,11 @@ snapshots:
     dependencies:
       glob: 7.2.3
 
-  rollup-plugin-obfuscator@1.1.0(javascript-obfuscator@4.1.0)(rollup@4.14.0):
+  rollup-plugin-obfuscator@1.1.0(javascript-obfuscator@4.1.0)(rollup@5.2.1):
     dependencies:
-      '@rollup/pluginutils': 5.1.0(rollup@4.14.0)
+      '@rollup/pluginutils': 5.1.0(rollup@5.2.1)
       javascript-obfuscator: 4.1.0
-      rollup: 4.14.0
+      rollup: 5.2.1
 
   rollup-plugin-terser@7.0.2(rollup@2.79.2):
     dependencies:
@@ -14527,6 +14753,35 @@ snapshots:
       '@rollup/rollup-win32-ia32-msvc': 4.14.0
       '@rollup/rollup-win32-x64-msvc': 4.14.0
       fsevents: 2.3.3
+
+  rollup@5.2.1:
+    optionalDependencies:
+      '@rollup/rollup-android-arm-eabi': 5.2.1
+      '@rollup/rollup-android-arm64': 5.2.1
+      '@rollup/rollup-android-x64': 5.2.1
+      '@rollup/rollup-darwin-arm64': 5.2.1
+      '@rollup/rollup-darwin-x64': 5.2.1
+      '@rollup/rollup-freebsd-arm64': 5.2.1
+      '@rollup/rollup-freebsd-x64': 5.2.1
+      '@rollup/rollup-linux-arm-gnueabihf': 5.2.1
+      '@rollup/rollup-linux-arm-musleabihf': 5.2.1
+      '@rollup/rollup-linux-arm64-gnu': 5.2.1
+      '@rollup/rollup-linux-arm64-musl': 5.2.1
+      '@rollup/rollup-linux-loong64-gnu': 5.2.1
+      '@rollup/rollup-linux-loong64-musl': 5.2.1
+      '@rollup/rollup-linux-ppc64-gnu': 5.2.1
+      '@rollup/rollup-linux-ppc64-musl': 5.2.1
+      '@rollup/rollup-linux-riscv64-gnu': 5.2.1
+      '@rollup/rollup-linux-riscv64-musl': 5.2.1
+      '@rollup/rollup-linux-s390x-gnu': 5.2.1
+      '@rollup/rollup-linux-x64-gnu': 5.2.1
+      '@rollup/rollup-linux-x64-musl': 5.2.1
+      '@rollup/rollup-openbsd-x64': 5.2.1
+      '@rollup/rollup-openharmony-arm64': 5.2.1
+      '@rollup/rollup-win32-arm64-msvc': 5.2.1
+      '@rollup/rollup-win32-ia32-msvc': 5.2.1
+      '@rollup/rollup-win32-x64-gnu': 5.2.1
+      '@rollup/rollup-win32-x64-msvc': 5.2.1
 
   rrweb-cssom@0.6.0: {}
 
@@ -15435,9 +15690,9 @@ snapshots:
       vfile: 3.0.1
       x-is-string: 0.1.0
 
-  unimport@3.7.1(rollup@4.14.0):
+  unimport@3.7.1(rollup@5.2.1):
     dependencies:
-      '@rollup/pluginutils': 5.1.0(rollup@4.14.0)
+      '@rollup/pluginutils': 5.1.0(rollup@5.2.1)
       acorn: 8.11.3
       escape-string-regexp: 5.0.0
       estree-walker: 3.0.3
@@ -15494,10 +15749,10 @@ snapshots:
 
   universalify@2.0.0: {}
 
-  unocss@0.58.9(postcss@8.4.38)(rollup@4.14.0)(supports-color@8.1.1)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1)):
+  unocss@0.58.9(postcss@8.4.38)(rollup@5.2.1)(supports-color@8.1.1)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1)):
     dependencies:
-      '@unocss/astro': 0.58.9(rollup@4.14.0)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1))
-      '@unocss/cli': 0.58.9(rollup@4.14.0)
+      '@unocss/astro': 0.58.9(rollup@5.2.1)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1))
+      '@unocss/cli': 0.58.9(rollup@5.2.1)
       '@unocss/core': 0.58.9
       '@unocss/extractor-arbitrary-variants': 0.58.9
       '@unocss/postcss': 0.58.9(postcss@8.4.38)
@@ -15515,7 +15770,7 @@ snapshots:
       '@unocss/transformer-compile-class': 0.58.9
       '@unocss/transformer-directives': 0.58.9
       '@unocss/transformer-variant-group': 0.58.9
-      '@unocss/vite': 0.58.9(rollup@4.14.0)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1))
+      '@unocss/vite': 0.58.9(rollup@5.2.1)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1))
     optionalDependencies:
       vite: 5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1)
     transitivePeerDependencies:
@@ -15523,25 +15778,25 @@ snapshots:
       - rollup
       - supports-color
 
-  unplugin-auto-import@0.17.5(@vueuse/core@10.7.2(vue@3.4.15(typescript@5.9.3)))(rollup@4.14.0):
+  unplugin-auto-import@0.17.5(@vueuse/core@10.7.2(vue@3.4.15(typescript@5.9.3)))(rollup@5.2.1):
     dependencies:
       '@antfu/utils': 0.7.7
-      '@rollup/pluginutils': 5.1.0(rollup@4.14.0)
+      '@rollup/pluginutils': 5.1.0(rollup@5.2.1)
       fast-glob: 3.3.2
       local-pkg: 0.5.0
       magic-string: 0.30.5
       minimatch: 9.0.3
-      unimport: 3.7.1(rollup@4.14.0)
+      unimport: 3.7.1(rollup@5.2.1)
       unplugin: 1.6.0
     optionalDependencies:
       '@vueuse/core': 10.7.2(vue@3.4.15(typescript@5.9.3))
     transitivePeerDependencies:
       - rollup
 
-  unplugin-combine@1.2.1(esbuild@0.19.5)(rollup@4.14.0)(unplugin@1.16.1)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1)):
+  unplugin-combine@1.2.1(esbuild@0.19.5)(rollup@5.2.1)(unplugin@1.16.1)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1)):
     optionalDependencies:
       esbuild: 0.19.5
-      rollup: 4.14.0
+      rollup: 5.2.1
       unplugin: 1.16.1
       vite: 5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1)
 
@@ -15565,10 +15820,10 @@ snapshots:
       pathe: 2.0.3
       picomatch: 4.0.2
 
-  unplugin-vue-components@0.26.0(@babel/parser@7.28.0)(rollup@4.14.0)(supports-color@8.1.1)(vue@3.4.15(typescript@5.9.3)):
+  unplugin-vue-components@0.26.0(@babel/parser@7.28.0)(rollup@5.2.1)(supports-color@8.1.1)(vue@3.4.15(typescript@5.9.3)):
     dependencies:
       '@antfu/utils': 0.7.6
-      '@rollup/pluginutils': 5.1.0(rollup@4.14.0)
+      '@rollup/pluginutils': 5.1.0(rollup@5.2.1)
       chokidar: 3.5.3
       debug: 4.3.4(supports-color@8.1.1)
       fast-glob: 3.3.2
@@ -15592,7 +15847,7 @@ snapshots:
     transitivePeerDependencies:
       - vue
 
-  unplugin-vue-macros@2.14.5(@vueuse/core@10.7.2(vue@3.4.15(typescript@5.9.3)))(esbuild@0.19.5)(rollup@4.14.0)(typescript@5.9.3)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1))(vue-tsc@1.8.27(typescript@5.9.3))(vue@3.4.15(typescript@5.9.3)):
+  unplugin-vue-macros@2.14.5(@vueuse/core@10.7.2(vue@3.4.15(typescript@5.9.3)))(esbuild@0.19.5)(rollup@5.2.1)(typescript@5.9.3)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1))(vue-tsc@1.8.27(typescript@5.9.3))(vue@3.4.15(typescript@5.9.3)):
     dependencies:
       '@vue-macros/better-define': 1.11.4(vue@3.4.15(typescript@5.9.3))
       '@vue-macros/boolean-prop': 0.5.5(vue@3.4.15(typescript@5.9.3))
@@ -15624,7 +15879,7 @@ snapshots:
       '@vue-macros/short-vmodel': 1.5.5(vue@3.4.15(typescript@5.9.3))
       '@vue-macros/volar': 0.30.15(typescript@5.9.3)(vue-tsc@1.8.27(typescript@5.9.3))(vue@3.4.15(typescript@5.9.3))
       unplugin: 1.16.1
-      unplugin-combine: 1.2.1(esbuild@0.19.5)(rollup@4.14.0)(unplugin@1.16.1)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1))
+      unplugin-combine: 1.2.1(esbuild@0.19.5)(rollup@5.2.1)(unplugin@1.16.1)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1))
       unplugin-vue-define-options: 1.5.5(vue@3.4.15(typescript@5.9.3))
       vue: 3.4.15(typescript@5.9.3)
     transitivePeerDependencies:
@@ -15638,12 +15893,12 @@ snapshots:
       - vue-tsc
       - webpack
 
-  unplugin-vue-markdown@0.25.2(rollup@4.14.0)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1)):
+  unplugin-vue-markdown@0.25.2(rollup@5.2.1)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1)):
     dependencies:
       '@mdit-vue/plugin-component': 1.0.0
       '@mdit-vue/plugin-frontmatter': 1.0.0
       '@mdit-vue/types': 1.0.0
-      '@rollup/pluginutils': 5.0.5(rollup@4.14.0)
+      '@rollup/pluginutils': 5.0.5(rollup@5.2.1)
       '@types/markdown-it': 13.0.6
       markdown-it: 13.0.2
       unplugin: 1.5.0
@@ -15651,12 +15906,12 @@ snapshots:
     transitivePeerDependencies:
       - rollup
 
-  unplugin-vue-router@0.7.0(rollup@4.14.0)(vue-router@4.2.5(vue@3.4.15(typescript@5.9.3)))(vue@3.4.15(typescript@5.9.3)):
+  unplugin-vue-router@0.7.0(rollup@5.2.1)(vue-router@4.2.5(vue@3.4.15(typescript@5.9.3)))(vue@3.4.15(typescript@5.9.3)):
     dependencies:
       '@babel/types': 7.23.0
-      '@rollup/pluginutils': 5.0.5(rollup@4.14.0)
-      '@vue-macros/common': 1.8.0(rollup@4.14.0)(vue@3.4.15(typescript@5.9.3))
-      ast-walker-scope: 0.5.0(rollup@4.14.0)
+      '@rollup/pluginutils': 5.0.5(rollup@5.2.1)
+      '@vue-macros/common': 1.8.0(rollup@5.2.1)(vue@3.4.15(typescript@5.9.3))
+      ast-walker-scope: 0.5.0(rollup@5.2.1)
       chokidar: 3.5.3
       fast-glob: 3.3.1
       json5: 2.2.3
@@ -15831,10 +16086,10 @@ snapshots:
       typescript: 5.9.3
       vue-tsc: 1.8.27(typescript@5.9.3)
 
-  vite-plugin-inspect@0.7.42(rollup@4.14.0)(supports-color@8.1.1)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1)):
+  vite-plugin-inspect@0.7.42(rollup@5.2.1)(supports-color@8.1.1)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1)):
     dependencies:
       '@antfu/utils': 0.7.10
-      '@rollup/pluginutils': 5.1.3(rollup@4.14.0)
+      '@rollup/pluginutils': 5.1.3(rollup@5.2.1)
       debug: 4.4.1(supports-color@8.1.1)
       error-stack-parser-es: 0.1.1
       fs-extra: 11.2.0
@@ -15846,10 +16101,10 @@ snapshots:
       - rollup
       - supports-color
 
-  vite-plugin-inspect@0.8.3(rollup@4.14.0)(supports-color@8.1.1)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1)):
+  vite-plugin-inspect@0.8.3(rollup@5.2.1)(supports-color@8.1.1)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1)):
     dependencies:
       '@antfu/utils': 0.7.7
-      '@rollup/pluginutils': 5.1.0(rollup@4.14.0)
+      '@rollup/pluginutils': 5.1.0(rollup@5.2.1)
       debug: 4.3.4(supports-color@8.1.1)
       error-stack-parser-es: 0.1.1
       fs-extra: 11.2.0
@@ -15921,7 +16176,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  vite-plugin-vue-devtools@1.0.0-rc.8(pug@3.0.2)(rollup@4.14.0)(supports-color@8.1.1)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1)):
+  vite-plugin-vue-devtools@1.0.0-rc.8(pug@3.0.2)(rollup@5.2.1)(supports-color@8.1.1)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1)):
     dependencies:
       '@vite-plugin-vue-devtools/core': 1.0.0-rc.8(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1))
       '@webfansplz/vuedoc-parser': 0.0.4(pug@3.0.2)(supports-color@8.1.1)
@@ -15929,7 +16184,7 @@ snapshots:
       execa: 8.0.1
       sirv: 2.0.3
       vite: 5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1)
-      vite-plugin-inspect: 0.7.42(rollup@4.14.0)(supports-color@8.1.1)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1))
+      vite-plugin-inspect: 0.7.42(rollup@5.2.1)(supports-color@8.1.1)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1))
       vite-plugin-vue-inspector: 4.0.2(supports-color@8.1.1)(vite@5.0.12(@types/node@20.12.7)(sass@1.74.1)(sugarss@2.0.0)(terser@5.43.1))
     transitivePeerDependencies:
       - '@nuxt/kit'
